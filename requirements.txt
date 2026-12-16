@@ -1,0 +1,4 @@
+
+# No external Python packages required.
+# Python 3 is required.
+# The WHOIS command-line tool must be installed separately.
